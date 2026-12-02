@@ -1,0 +1,47 @@
+{
+  "session_start": "2025-12-07T21:19:46.936582",
+  "session_end": "2025-12-07T21:20:34.661275",
+  "statistics": {
+    "total_drowsy_events": 0,
+    "total_sleep_events": 0,
+    "total_yawn_events": 0,
+    "total_alerts": 0
+  },
+  "events": [
+    {
+      "timestamp": "2025-12-07T21:19:59.261197",
+      "type": "yawn",
+      "details": {
+        "mar": 0.7038367805234568
+      }
+    },
+    {
+      "timestamp": "2025-12-07T21:20:06.021176",
+      "type": "yawn",
+      "details": {
+        "mar": 1.2389310366935955
+      }
+    },
+    {
+      "timestamp": "2025-12-07T21:20:08.539010",
+      "type": "sleep",
+      "details": {
+        "ear": 0.10223982668591672
+      }
+    },
+    {
+      "timestamp": "2025-12-07T21:20:19.203003",
+      "type": "sleep",
+      "details": {
+        "ear": 0.10575693438905392
+      }
+    },
+    {
+      "timestamp": "2025-12-07T21:20:24.606487",
+      "type": "yawn",
+      "details": {
+        "mar": 0.9150431103323247
+      }
+    }
+  ]
+}
